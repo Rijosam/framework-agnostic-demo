@@ -1,5 +1,3 @@
--- This file allow to write SQL commands that will be emitted in test and dev.
-
 INSERT INTO quote (text, character) VALUES ('They don’t know that we know they know we know.', 'Phoebe');
 INSERT INTO quote (text, character) VALUES ('Oh, I wish I could, but I don’t want to.', 'Phoebe');
 INSERT INTO quote (text, character) VALUES ('I don''t even have a ''pla.', 'Phoebe');

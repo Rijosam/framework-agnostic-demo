@@ -1,0 +1,10 @@
+INSERT INTO quote (text, character) VALUES ('Leave half your suitcase empty. You are coming back with a carpet, three lamps and things you did not know existed','');
+INSERT INTO quote (text, character) VALUES ('Forget the conference. Your real mission is to find the best tagine', '');
+INSERT INTO quote (text, character) VALUES ('When shopping in the souk, never accept the first price','');
+INSERT INTO quote (text, character) VALUES ('Save your hotel address offline. And take a screenshot. And maybe print it. You never know','');
+INSERT INTO quote (text, character) VALUES ('First rule: never refuse mint tea. I am not sure what happens if you do, but do not risk it','');
+INSERT INTO quote (text, character) VALUES ('If someone invites you for couscous on Friday, cancel your other plans. Trust me','');
+INSERT INTO quote (text, character) VALUES ('If you think you got a bargain in the souk, the seller probably thinks so too', '');
+INSERT INTO quote (text, character) VALUES ('If you get lost, just look confident. Apparently that is how everyone navigates','');
+INSERT INTO quote (text, character) VALUES ('Do not tell the shopkeeper you are just looking. That is how a two-minute visit becomes a 45-minute friendship','');
+INSERT INTO quote (text, character) VALUES ('Remember, you are going to a tech conference. Try to come back with at least one technical insight between all those tagines','');
